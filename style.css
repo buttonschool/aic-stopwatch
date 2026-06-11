@@ -9,6 +9,8 @@ body {
   min-height: 100vh;
   font-family: system-ui, sans-serif;
   line-height: 1.5;
+  background: #fff0f6;
+  color: #831843;
 }
 
 main {
@@ -33,6 +35,7 @@ time {
   font-size: 2.5rem;
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.05em;
+  color: #db2777;
 }
 
 section[aria-label="Controls"] {
