@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Stopwatch</h1>
+
+      <section aria-label="Elapsed time">
+        <p>
+          <time id="display" datetime="PT0S">
+            <span id="hours" aria-label="hours">00</span>
+            <span aria-hidden="true">:</span>
+            <span id="minutes" aria-label="minutes">00</span>
+            <span aria-hidden="true">:</span>
+            <span id="seconds" aria-label="seconds">00</span>
+            <span aria-hidden="true">.</span>
+            <span id="milliseconds" aria-label="milliseconds">00</span>
+          </time>
+        </p>
+      </section>
+
+      <section aria-label="Controls">
+        <button type="button" id="start">Start</button>
+        <button type="button" id="pause">Pause</button>
+        <button type="button" id="reset">Reset</button>
+      </section>
+
+      <section aria-label="Laps">
+        <h2>Laps</h2>
+        <ol id="laps"></ol>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
